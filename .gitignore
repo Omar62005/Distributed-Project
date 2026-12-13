@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Local portable Node runtime (>100 MB binary)
+.tools/
+
+# Build outputs & logs
+dist/
+dist-ssr/
+*.log
+npm-debug.log*
+
+# OS & editor metadata
+.DS_Store
+.bevel/
+.idea/
+.vscode/*
+!.vscode/extensions.json
